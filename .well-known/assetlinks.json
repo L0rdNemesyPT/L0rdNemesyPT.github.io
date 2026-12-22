@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.l0rdnemesypt.sobreviventes",
+      "sha256_cert_fingerprints": ["C3:35:52:7C:EB:4B:E1:E6:72:43:5D:44:48:7D:81:A6:CD:9A:D6:D3:D8:D0:5C:2C:6A:D7:D5:D6:6B:8F:A7:35"]
+    }
+  }
+]
